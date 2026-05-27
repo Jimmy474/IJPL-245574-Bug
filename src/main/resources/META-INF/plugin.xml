@@ -9,11 +9,11 @@
     ]]></description>
 
     <depends>com.intellij.modules.platform</depends>
+    <depends>org.intellij.plugins.markdown</depends>
 
-    <resource-bundle>messages.MyBundle</resource-bundle>
-
+    <extensions defaultExtensionNs="org.intellij.markdown">
+        <flavourProvider implementation="com.github.jimmy474.ijpl245574bug.CustomMarkdownFlavour"/>
+    </extensions>
     <extensions defaultExtensionNs="com.intellij">
-        <toolWindow factoryClass="com.github.jimmy474.ijpl245574bug.toolWindow.MyToolWindowFactory" id="MyToolWindow"/>
-        <postStartupActivity implementation="com.github.jimmy474.ijpl245574bug.startup.MyProjectActivity" />
     </extensions>
 </idea-plugin>
